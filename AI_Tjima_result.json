@@ -1,89 +1,89 @@
 {
   "best": {
-    "body": 0.49,
-    "breaker": 3.14,
-    "aggro": 4.11,
-    "removal": 1.61,
-    "blocker": 3.61,
-    "defenseNeed": 2.17,
-    "link": 3.4,
-    "costEff": 0.24,
-    "freeBonus": 3.43,
-    "extjia": 3.03,
-    "manaHit": 0.5,
-    "sevenChain": 6.39,
-    "mana4": 1.44,
-    "atkShield": 4.69,
-    "atkAggro": 3.77,
-    "stRisk": 0.53,
-    "defShield": 3,
-    "bigNum": 0.22,
-    "exTjiaDeny": 3.84,
-    "zeroStackRisk": 18.5,
-    "takeSingle": 0.87,
-    "tripleBlock": 0.76
+    "body": 0.53,
+    "breaker": 2.89,
+    "aggro": 5.68,
+    "removal": 0.99,
+    "blocker": 3.18,
+    "defenseNeed": 2.46,
+    "link": 4.42,
+    "costEff": 0.21,
+    "freeBonus": 2.81,
+    "extjia": 6,
+    "manaHit": 0.53,
+    "sevenChain": 4.11,
+    "mana4": 1.51,
+    "atkShield": 2.39,
+    "atkAggro": 6.73,
+    "stRisk": 0.81,
+    "defShield": 3.4,
+    "bigNum": 0.36,
+    "exTjiaDeny": 3.24,
+    "zeroStackRisk": 14.92,
+    "takeSingle": 0.93,
+    "tripleBlock": 0.88
   },
   "history": [
     {
       "gen": 1,
-      "parentRate": 0.5,
-      "childRate": 0.5,
+      "parentRate": 0.52,
+      "childRate": 0.48,
       "adopted": false
     },
     {
       "gen": 2,
-      "parentRate": 0.496,
-      "childRate": 0.504,
-      "adopted": true
+      "parentRate": 0.52,
+      "childRate": 0.48,
+      "adopted": false
     },
     {
       "gen": 3,
-      "parentRate": 0.53,
-      "childRate": 0.47,
-      "adopted": false
-    },
-    {
-      "gen": 4,
-      "parentRate": 0.518,
-      "childRate": 0.482,
-      "adopted": false
-    },
-    {
-      "gen": 5,
-      "parentRate": 0.49,
-      "childRate": 0.51,
-      "adopted": true
-    },
-    {
-      "gen": 6,
-      "parentRate": 0.498,
-      "childRate": 0.502,
-      "adopted": true
-    },
-    {
-      "gen": 7,
-      "parentRate": 0.496,
-      "childRate": 0.504,
-      "adopted": true
-    },
-    {
-      "gen": 8,
       "parentRate": 0.492,
       "childRate": 0.508,
       "adopted": true
     },
     {
+      "gen": 4,
+      "parentRate": 0.526,
+      "childRate": 0.474,
+      "adopted": false
+    },
+    {
+      "gen": 5,
+      "parentRate": 0.478,
+      "childRate": 0.522,
+      "adopted": true
+    },
+    {
+      "gen": 6,
+      "parentRate": 0.506,
+      "childRate": 0.494,
+      "adopted": false
+    },
+    {
+      "gen": 7,
+      "parentRate": 0.522,
+      "childRate": 0.478,
+      "adopted": false
+    },
+    {
+      "gen": 8,
+      "parentRate": 0.512,
+      "childRate": 0.488,
+      "adopted": false
+    },
+    {
       "gen": 9,
-      "parentRate": 0.454,
-      "childRate": 0.546,
+      "parentRate": 0.47,
+      "childRate": 0.53,
       "adopted": true
     },
     {
       "gen": 10,
-      "parentRate": 0.52,
-      "childRate": 0.48,
-      "adopted": false
+      "parentRate": 0.486,
+      "childRate": 0.514,
+      "adopted": true
     }
   ],
-  "generatedAt": "2026-12-20T09:38:58.858Z"
+  "generatedAt": "2026-12-21T10:49:35.373Z"
 }
